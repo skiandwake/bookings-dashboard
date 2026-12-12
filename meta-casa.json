@@ -2,9 +2,9 @@
   "listing_key": "casa",
   "compset": "ABB Comp: 3BR Houses Similar or slightly less nice than Casa created 20260815",
   "compset_n_listings": 21,
-  "compset_median_price": "318.75",
+  "compset_median_price": "319.0",
   "rows": 540,
-  "date_first": "2026-06-14",
-  "date_last": "2027-12-05",
+  "date_first": "2026-06-15",
+  "date_last": "2027-12-06",
   "source_payload": "neighborhood-casa.json"
 }
