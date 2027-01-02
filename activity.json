@@ -807,5 +807,12 @@
     "compset_casa": "ABB Comp: 3BR Houses Similar or slightly less nice than Casa created 20260815",
     "casita": 0.705,
     "compset_casita": "ABB: 2 Bedrooms"
+  },
+  {
+    "date": "2027-01-02",
+    "casa": 1.12,
+    "compset_casa": "ABB Comp: 3BR Houses Similar or slightly less nice than Casa created 20260815",
+    "casita": 0.775,
+    "compset_casita": "ABB: 2 Bedrooms"
   }
 ]
